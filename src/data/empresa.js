@@ -35,11 +35,13 @@ export const empresa = {
 
   contato: {
     email: "contato@novatech.com.br",
-    telefone: "(86) 00000-0000",
+    telefone: "(86) 98873-6422",
+
     endereco: {
-      logradouro: "Rua Professor Bem, 13",
-      complemento: "Sala 203",
-      bairro: "Centro",
+      logradouro: "Rua Antônio José de Melo",
+      numero: "203",
+      complemento: "Sala 12",
+      bairro: "Matadouro",
       cidadeEstado: "Piripiri, PI",
       cep: "64260-000"
     }

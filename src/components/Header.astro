@@ -9,9 +9,9 @@ const currentPath = Astro.url.pathname;
   <div class="faixa-topo"></div>
 
   <div class="container cabecalho-container">
-    <a href="/">
+    <a href="/" class="logo-link">
       <img
-        src="/images/logo-nova-tech.png.webp"
+        src="/images/logo-nova-tech.png"
         alt={`Logotipo da ${empresa.nome}`}
         class="logo-img"
       />
@@ -65,13 +65,14 @@ const currentPath = Astro.url.pathname;
     align-items: center;
     flex-wrap: wrap;
     gap: 1.5rem;
-    padding-top: 1.5rem;
+    padding-top: 1rem;
   }
 
   .logo-img {
-    height: 60px;
+    height: 90px;
     width: auto;
     display: block;
+    object-fit: contain;
   }
 
   .navegacao ul {

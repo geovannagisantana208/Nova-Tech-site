@@ -11,16 +11,26 @@ const { titulo, descricao } = Astro.props;
 <html lang="pt-BR">
   <head>
     <meta charset="utf-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <link
+      rel="icon"
+      type="image/png"
+      href="/images/icone-nova-tech.png"
+    />
+
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description" content={descricao} />
+
     <title>{titulo} | {empresa.nome}</title>
   </head>
+
   <body>
     <Header />
+
     <main>
       <slot />
     </main>
+
     <Footer />
   </body>
 </html>

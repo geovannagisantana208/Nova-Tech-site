@@ -1,24 +1,27 @@
-/* src/styles/global.css */
-:root {
-  /* Paleta de Cores baseada no Logo */
-  --cor-primaria: #0d1520;
-  --cor-secundaria: #0058ec;
-  --cor-destaque: #008ff7;
-  --cor-fundo: #ffffff;
-  --cor-fundo-alt: #f8fafc;
-  --cor-texto: #334155;
-  --cor-texto-secundario: #64748b;
-  --cor-texto-invertido: #ffffff;
-  --cor-texto-invertido-suave: #cbd5e1;
-  --cor-borda: #e2e8f0;
 
-  --cor-hero-fim: #00224d;
+/* src/styles/global.css */
+
+:root {
+  /* Paleta de Cores - Nova Tech */
+  --cor-primaria: #35243B;
+  --cor-secundaria: #D65A9E;
+  --cor-destaque: #EFA6C8;
+  --cor-fundo: #FFFFFF;
+  --cor-fundo-alt: #FFF5FA;
+  --cor-texto: #35243B;
+  --cor-texto-secundario: #765F72;
+  --cor-texto-invertido: #FFFFFF;
+  --cor-texto-invertido-suave: #F8D7E8;
+  --cor-borda: #F0D6E5;
+
+  --cor-hero-fim: #8E4A83;
 
   --degrade-marca: linear-gradient(
     90deg,
     var(--cor-secundaria),
     var(--cor-destaque)
   );
+
   --degrade-hero: linear-gradient(
     135deg,
     var(--cor-primaria),
