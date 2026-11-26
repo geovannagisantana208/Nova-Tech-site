@@ -71,6 +71,14 @@ export const empresa = {
       alt: "Foto de Beatriz Oliveira",
       descricao:
         "Responsável por analisar necessidades, identificar soluções e planejar sistemas tecnológicos que atendam aos objetivos dos clientes."
+    },
+    {
+      nome: "Kaio Jorge",
+      cargo: "Analista de Segurança da Informação",
+      foto: "/images/kaio.png.jpeg",
+      alt: "Foto de Kaio Jorge",
+      descricao:
+        "Responsável por identificar vulnerabilidades, proteger sistemas e dados e contribuir para a segurança das soluções tecnológicas da Nova Tech."
     }
   ]
 };
