@@ -45,9 +45,8 @@ import { empresa } from '../data/empresa.js';
 </LayoutBase>
 
 <style>
-  .cabecalho-secao {
-    text-align: center;
-    margin-bottom: 3rem;
+  .cabecalho-secao p {
+    max-width: 600px;
   }
 
   .cabecalho-secao h1 {
@@ -56,8 +55,10 @@ import { empresa } from '../data/empresa.js';
 
   .grid-equipe {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 2rem;
+    max-width: 1100px;
+    margin: 0 auto;
   }
 
   .card-membro-conteudo {
@@ -93,5 +94,11 @@ import { empresa } from '../data/empresa.js';
     font-size: 0.95rem;
     color: var(--cor-texto-secundario);
     margin-bottom: 0;
+  }
+
+  @media (max-width: 768px) {
+    .grid-equipe {
+      grid-template-columns: 1fr;
+    }
   }
 </style>

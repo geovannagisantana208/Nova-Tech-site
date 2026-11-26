@@ -63,6 +63,14 @@ export const empresa = {
       alt: "Foto de Geovanna Araujo",
       descricao:
         "Atua no desenvolvimento de soluções de software, transformando ideias em ferramentas tecnológicas."
+    },
+    {
+      nome: "Beatriz Oliveira",
+      cargo: "Analista de Sistemas",
+      foto: "/images/beatriz.jpg.jpeg",
+      alt: "Foto de Beatriz Oliveira",
+      descricao:
+        "Responsável por analisar necessidades, identificar soluções e planejar sistemas tecnológicos que atendam aos objetivos dos clientes."
     }
   ]
 };
