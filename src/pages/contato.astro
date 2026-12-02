@@ -19,6 +19,13 @@ import { empresa } from '../data/empresa.js';
         </p>
       </header>
 
+      <div class="fachada-empresa">
+        <img
+          src="/images/fachada-nova-tech.png"
+          alt="Fachada moderna da empresa Nova Tech"
+        />
+      </div>
+
       <div class="grid-contato">
         <Cartao>
           <h2>Informações de Contato</h2>
@@ -74,6 +81,20 @@ import { empresa } from '../data/empresa.js';
   .cabecalho-secao {
     text-align: center;
     margin-bottom: 3rem;
+  }
+
+  .fachada-empresa {
+    margin-bottom: 3rem;
+    overflow: hidden;
+    border: 3px solid var(--cor-secundaria);
+    border-radius: 16px;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.12);
+  }
+
+  .fachada-empresa img {
+    display: block;
+    width: 100%;
+    height: auto;
   }
 
   .grid-contato {
